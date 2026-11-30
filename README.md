@@ -30,7 +30,7 @@ Romstalgia is free. It contains and downloads no games: it manages the copies yo
 
 | | |
 |---|---|
-| ![Grid view with drawn media](images/grid.en.png) | ![Status of all collections](images/collections.en.png) |
+| ![Grid view with ScreenScraper covers](images/grid.en.png) | ![Status of all collections](images/collections.en.png) |
 | **Grid view**: covers, or the game's media drawn by Romstalgia | **Status of all collections** at a glance |
 | ![Syncing a Recalbox](images/sync.en.png) | |
 | **Sync a device**: lists, `gamelist.xml`, `.m3u`, BIOS, emulators | |

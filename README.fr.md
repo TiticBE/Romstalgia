@@ -32,7 +32,7 @@ Romstalgia est gratuit. Il ne contient et ne télécharge aucun jeu : il gère l
 
 | | |
 |---|---|
-| ![Grille avec les supports dessinés](images/grid.fr.png) | ![État de toutes les collections](images/collections.fr.png) |
+| ![Grille avec les jaquettes ScreenScraper](images/grid.fr.png) | ![État de toutes les collections](images/collections.fr.png) |
 | **Grille** : jaquettes, ou le support du jeu dessiné par Romstalgia | **État de toutes les collections** d'un coup d'œil |
 | ![Synchroniser une Recalbox](images/sync.fr.png) | |
 | **Synchroniser un appareil** : listes, `gamelist.xml`, `.m3u`, BIOS, émulateurs | |
