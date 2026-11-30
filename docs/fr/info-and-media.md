@@ -11,7 +11,7 @@ un compte, gratuit.
    choisissez les médias voulus (écran titre, captures, mix, boîtes 2D et 3D, support, logo, manuel PDF…) et la langue
    des résumés. L'icône du bouton montre l'état du compte (coche verte si tout va bien).
 2. **Infos ScreenScraper** sur un dossier ou une liste : chaque jeu est cherché par les sommes de ses ROMs, donc
-   reconnu même mal nommé. La recherche tourne en tâche de fond ; vous pouvez continuer à utiliser Retrolith.
+   reconnu même mal nommé. La recherche tourne en tâche de fond ; vous pouvez continuer à utiliser Romstalgia.
 
 Sont récupérés : résumé, date, éditeur, développeur, genres et sous-genres, modes de jeu, série, nombre de joueurs,
 note, et les médias choisis. Votre quota quotidien ScreenScraper s'applique.

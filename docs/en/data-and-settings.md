@@ -4,9 +4,9 @@
 
 ## Where your data is
 
-In the portable version everything is in the `Data` folder next to `Retrolith.exe`: the database (`retrolith.db`),
+In the portable version everything is in the `Data` folder next to `Romstalgia.exe`: the database (`romstalgia.db`),
 settings, media (`media`), database backups (`backups`), game saves (`saves`) and logs (`logs`). Your ROMs stay in your
-collections' root folders: Retrolith does not copy them into `Data`.
+collections' root folders: Romstalgia does not copy them into `Data`.
 
 ## Database
 
@@ -22,7 +22,7 @@ collections' root folders: Retrolith does not copy them into `Data`.
 
 ## Shared data folder
 
-To use Retrolith on several PCs, **never at the same time**: "⋯" menu › **Shared data folder…**. Pick a folder on a
+To use Romstalgia on several PCs, **never at the same time**: "⋯" menu › **Shared data folder…**. Pick a folder on a
 network share, OneDrive or Synology Drive. Lists, ratings, devices, collection settings, ScreenScraper info and personal
 catalogs are written there; the database stays on each PC. A newer version is picked up at startup; in a conflict you
 choose, and the other version is kept as a backup.
@@ -35,12 +35,12 @@ go to sleep, progress shows on the taskbar icon, and a notification announces th
 
 ## Language
 
-"⋯" menu › **Language / Langue…**: English or French, applied on restart. Until a language is chosen, Retrolith follows
+"⋯" menu › **Language / Langue…**: English or French, applied on restart. Until a language is chosen, Romstalgia follows
 Windows. File and folder names written to disk stay in English.
 
 ## Updates
 
-At startup, at most once a day, Retrolith checks whether a new version is published. If so, a banner offers it:
+At startup, at most once a day, Romstalgia checks whether a new version is published. If so, a banner offers it:
 **What's new** to read the changes, **Update** to download it. The zip is checked against its SHA-256 checksum and put in
 place on restart. Nothing is installed without that click, and your data (`Data`) is never touched. Without a network
 connection nothing is shown.
@@ -50,7 +50,7 @@ connection nothing is shown.
 "⋯" menu › **Diagnostics**:
 
 - **Copy the diagnostics**: puts the version, system, database state and the end of the log on the clipboard, to paste
-  into an [issue](https://github.com/TiticBE/Retrolith/issues);
+  into an [issue](https://github.com/TiticBE/Romstalgia/issues);
 - **Open the diagnostic logs folder**: one log per day (operations, errors, interface freezes), kept 30 days.
 
 The **File log** (toolbar) lists the latest copies, moves and deletions.

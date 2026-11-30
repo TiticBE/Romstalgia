@@ -4,7 +4,7 @@
 
 ## Redump games with several tracks
 
-A CD game is often a sheet (`.cue`, `.gdi`, `.ccd`, `.mds`) and its tracks (`.bin`, `.img`, `.sub`, `.mdf`). Retrolith
+A CD game is often a sheet (`.cue`, `.gdi`, `.ccd`, `.mds`) and its tracks (`.bin`, `.img`, `.sub`, `.mdf`). Romstalgia
 recognises them without any setting:
 
 - inside the game's zip or as plain files;
@@ -31,8 +31,8 @@ Mega-CD…).
 
 ### Converting with chdman
 
-Conversion uses **chdman**, MAME's tool. Retrolith does not ship it: install [MAME](https://www.mamedev.org/) (chdman
-sits next to `mame.exe`) and add its folder to the PATH, or declare MAME in LaunchBox. Retrolith finds it on its own;
+Conversion uses **chdman**, MAME's tool. Romstalgia does not ship it: install [MAME](https://www.mamedev.org/) (chdman
+sits next to `mame.exe`) and add its folder to the PATH, or declare MAME in LaunchBox. Romstalgia finds it on its own;
 otherwise the actions are greyed out and the tooltip says why.
 
 - **Convert to CHD** (right-click a complete game) or a folder's **CHD** button ("Convert all to CHD");
@@ -57,7 +57,7 @@ MAME and FinalBurn Neo DATs (Logiqx XML, ClrMamePro, or `mame -listxml` output) 
 The type is recognised at every scan from your zips and shown in the header ("· split sets"). Correct it with
 collection menu › **Arcade set type…**. **Repair never changes the set type** and never removes a ROM from an arcade zip.
 
-### What Retrolith understands
+### What Romstalgia understands
 
 - parents and clones, shared ROMs, BIOS and devices, CHD disks (`<game>\<disk>.chd`);
 - a ROM marked `nodump` is never required;

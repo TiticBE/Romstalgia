@@ -11,7 +11,7 @@ account; it is free.
    (title screen, screenshots, mix, 2D and 3D boxes, media, logo, PDF manual…) and the language of summaries. The
    button's icon shows the account state (a green tick when all is well).
 2. **ScreenScraper info** on a folder or a list: each game is looked up by its ROM checksums, so it is found even when
-   misnamed. The lookup runs in the background; you can keep using Retrolith.
+   misnamed. The lookup runs in the background; you can keep using Romstalgia.
 
 Fetched: summary, date, publisher, developer, genres and sub-genres, game modes, series, number of players, rating, and
 the chosen media. Your daily ScreenScraper quota applies.

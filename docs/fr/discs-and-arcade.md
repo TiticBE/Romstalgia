@@ -5,7 +5,7 @@
 ## Jeux Redump sur plusieurs pistes
 
 Un jeu sur CD est souvent une feuille (`.cue`, `.gdi`, `.ccd`, `.mds`) et ses pistes (`.bin`, `.img`, `.sub`, `.mdf`).
-Retrolith les reconnaît sans réglage :
+Romstalgia les reconnaît sans réglage :
 
 - dans le zip du jeu comme en fichiers simples ;
 - dans le dossier du DAT ou dans un sous-dossier au nom du jeu.
@@ -32,8 +32,8 @@ Dreamcast, PC Engine CD, Mega-CD…).
 
 ### Convertir avec chdman
 
-La conversion utilise **chdman**, l'outil de MAME. Retrolith ne le fournit pas : installez [MAME](https://www.mamedev.org/)
-(chdman est à côté de `mame.exe`) et ajoutez son dossier au PATH, ou déclarez MAME dans LaunchBox. Retrolith le trouve
+La conversion utilise **chdman**, l'outil de MAME. Romstalgia ne le fournit pas : installez [MAME](https://www.mamedev.org/)
+(chdman est à côté de `mame.exe`) et ajoutez son dossier au PATH, ou déclarez MAME dans LaunchBox. Romstalgia le trouve
 seul ; sinon les actions sont grisées et l'infobulle dit pourquoi.
 
 - **Convertir en CHD** (clic droit sur un jeu complet) ou le bouton **CHD** d'un dossier (« Tout convertir en CHD ») ;
@@ -59,7 +59,7 @@ Le type est reconnu à chaque scan d'après vos zips, et affiché dans l'en-têt
 de la collection › **Type de sets d'arcade…**. **La réparation ne change jamais le type de set** et ne retire jamais une
 ROM d'un zip d'arcade.
 
-### Ce que Retrolith comprend
+### Ce que Romstalgia comprend
 
 - parents et clones, ROMs partagées, BIOS et périphériques, disques CHD (`<jeu>\<disque>.chd`) ;
 - une ROM marquée `nodump` n'est jamais exigée ;

@@ -1,15 +1,15 @@
-# Retrolith
+# Romstalgia
 
 **[English](README.md)** · Français
 
-**Gestionnaire de collections de jeux rétro pour Windows.** Retrolith compare vos ROMs aux catalogues de référence
+**Gestionnaire de collections de jeux rétro pour Windows.** Romstalgia compare vos ROMs aux catalogues de référence
 (fichiers DAT de TOSEC, No-Intro, Redump, MAME, FinalBurn Neo…) ou à vos propres catalogues, vous dit ce qui est
 complet, mal rangé, manquant ou inconnu, range vos fichiers dans les zips officiels, et copie vos jeux sur une
 Recalbox, une Batocera, un MiSTer ou dans LaunchBox.
 
-Retrolith est gratuit. Il ne contient et ne télécharge aucun jeu : il gère les copies que vous possédez.
+Romstalgia est gratuit. Il ne contient et ne télécharge aucun jeu : il gère les copies que vous possédez.
 
-![Retrolith : une collection TOSEC, son arborescence et les jeux d'un DAT](images/main.fr.png)
+![Romstalgia : une collection TOSEC, son arborescence et les jeux d'un DAT](images/main.fr.png)
 
 ## Ce qu'il fait
 
@@ -27,30 +27,29 @@ Retrolith est gratuit. Il ne contient et ne télécharge aucun jeu : il gère le
   « tient sur 64 Go »…).
 - **Synchronisation** avec Recalbox, Batocera, MiSTer et LaunchBox : jeux, `gamelist.xml`, `.m3u` des jeux sur plusieurs
   disques, médias, BIOS manquants, émulateur par machine ou par jeu ; favoris, statistiques de jeu et sauvegardes
-  reviennent dans Retrolith.
+  reviennent dans Romstalgia.
 - **Interface en français et en anglais**, sauvegardes de la base, dossier de données partagé entre plusieurs PC.
 
 | | |
 |---|---|
 | ![Grille avec les supports dessinés](images/grid.fr.png) | ![État de toutes les collections](images/collections.fr.png) |
-| **Grille** : jaquettes, ou le support du jeu dessiné par Retrolith | **État de toutes les collections** d'un coup d'œil |
+| **Grille** : jaquettes, ou le support du jeu dessiné par Romstalgia | **État de toutes les collections** d'un coup d'œil |
 | ![Synchroniser une Recalbox](images/sync.fr.png) | |
 | **Synchroniser un appareil** : listes, `gamelist.xml`, `.m3u`, BIOS, émulateurs | |
 
 ## Télécharger et installer
 
-1. Téléchargez le dernier `Retrolith-<version>-win-x64.zip` sur la page des
-   **[versions](https://github.com/TiticBE/Retrolith/releases/latest)**.
-2. Décompressez-le où vous voulez (par exemple `C:\Retrolith` ou une clé USB) et lancez **`Retrolith.exe`**.
+1. Téléchargez le dernier `Romstalgia-<version>-win-x64.zip` sur la page des
+   **[versions](https://github.com/TiticBE/Romstalgia/releases/latest)**.
+2. Décompressez-le où vous voulez (par exemple `C:\Romstalgia` ou une clé USB) et lancez **`Romstalgia.exe`**.
 
-Rien d'autre à installer. Retrolith est portable : ses données (base, réglages, médias) sont gardées dans le dossier
+Rien d'autre à installer. Romstalgia est portable : ses données (base, réglages, médias) sont gardées dans le dossier
 `Data`, à côté de l'exécutable. Les nouvelles versions sont proposées au démarrage et s'installent d'un clic.
-
 **Configuration** : Windows 10 (version 1809 ou plus récente) ou Windows 11, 64 bits (x64).
 
 ### Avertissement de Windows au premier lancement
 
-Retrolith n'est pas encore signé numériquement. Au premier lancement, Windows peut afficher « Windows a protégé votre
+Romstalgia n'est pas encore signé numériquement. Au premier lancement, Windows peut afficher « Windows a protégé votre
 ordinateur » : cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Cet avertissement vient de
 ce que le fichier est récent et peu téléchargé, pas d'un problème détecté. La somme SHA-256 de chaque zip est publiée à
 côté de lui (`.sha256`) si vous voulez le vérifier.
@@ -66,16 +65,16 @@ Le guide détaille chaque étape : **[Guide de l'utilisateur](docs/fr/index.md)*
 
 ## Aide et suggestions
 
-- Une question, une idée, un mot sur Retrolith : écrivez dans les
-  **[Discussions](https://github.com/TiticBE/Retrolith/discussions)** (en français ou en anglais).
-- Quelque chose qui ne marche pas : ouvrez un **[ticket](https://github.com/TiticBE/Retrolith/issues)**. Joignez si
+- Une question, une idée, un mot sur Romstalgia : écrivez dans les
+  **[Discussions](https://github.com/TiticBE/Romstalgia/discussions)** (en français ou en anglais).
+- Quelque chose qui ne marche pas : ouvrez un **[ticket](https://github.com/TiticBE/Romstalgia/issues)**. Joignez si
   possible le diagnostic (menu « ⋯ » › « Diagnostic » › « Copier le diagnostic »).
 - Les questions courantes : **[FAQ](docs/fr/faq.md)**.
 
 ## Licence
 
-Retrolith est un freeware : gratuit pour un usage personnel et non commercial, code fermé, tous droits réservés. Voir
+Romstalgia est un freeware : gratuit pour un usage personnel et non commercial, code fermé, tous droits réservés. Voir
 `LICENSE.txt` dans le zip, ainsi que `THIRD-PARTY-NOTICES.txt` pour les composants tiers.
 
-Merci aux projets dont Retrolith utilise les données : TOSEC, No-Intro, Redump, MAME, FinalBurn Neo, ScreenScraper et
+Merci aux projets dont Romstalgia utilise les données : TOSEC, No-Intro, Redump, MAME, FinalBurn Neo, ScreenScraper et
 Recalbox.

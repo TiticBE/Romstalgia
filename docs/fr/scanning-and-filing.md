@@ -51,7 +51,7 @@ dernier scan :
 - les fichiers inconnus peuvent être mis de côté dans `_Unknown`.
 
 Même aperçu avant de toucher au moindre fichier. Toute suppression passe par la corbeille de Windows (ou par
-`_Retrolith Trash` sur un lecteur réseau, qui n'a pas de corbeille). Chaque action est notée dans le **Journal des
+`_Romstalgia Trash` sur un lecteur réseau, qui n'a pas de corbeille). Chaque action est notée dans le **Journal des
 fichiers** (barre d'outils).
 
 ## Compléter depuis une autre collection
@@ -74,6 +74,6 @@ ne voit pas, est signalé. Menu de la collection › **Vérifier l'intégrité (
 
 ## Disquettes modifiées par un jeu
 
-Un jeu lancé directement depuis son dossier peut écrire sur sa disquette. Retrolith la reconnaît au scan (« Disquette
+Un jeu lancé directement depuis son dossier peut écrire sur sa disquette. Romstalgia la reconnaît au scan (« Disquette
 modifiée par le jeu ») au lieu de la compter parmi les inconnus. La réparation la garde comme sauvegarde du jeu avant de
 remettre la bonne copie.

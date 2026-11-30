@@ -4,7 +4,7 @@
 
 ## Plusieurs collections
 
-Retrolith gère autant de collections que vous voulez. Chacune a son pack de DATs, son dossier racine, ses listes et ses
+Romstalgia gère autant de collections que vous voulez. Chacune a son pack de DATs, son dossier racine, ses listes et ses
 appareils. Le menu de la collection (à côté de son nom) permet de :
 
 - passer d'une collection à l'autre ;
@@ -32,12 +32,12 @@ selon le nouveau format, listes et notes suivent, aucun fichier n'est déplacé.
 
 Pour TOSEC, **Rangement sur le disque : un dossier par DAT** (menu de la collection) choisit entre un dossier par DAT
 et l'arborescence officielle. Changer d'avis ne déplace aucun fichier : la réparation rangera ensuite selon le
-nouveau choix. Retrolith propose de lui-même la disposition qu'il reconnaît sur le disque. L'affichage de
+nouveau choix. Romstalgia propose de lui-même la disposition qu'il reconnaît sur le disque. L'affichage de
 l'arborescence (par machine ou par DAT) se choisit à part, au-dessus de l'arbre.
 
 ## Noms des jeux décodés
 
-Quel que soit le format, Retrolith lit dans le nom du jeu : titre, version, année, éditeur, régions, langues,
+Quel que soit le format, Romstalgia lit dans le nom du jeu : titre, version, année, éditeur, régions, langues,
 traductions, support, et les marques comme `[!]` (dump vérifié), `[a]` (variante), `[b]` (mauvais dump), `[cr]`
 (crack), `[h]` (hack), `[t]` (trainer), `(Beta)`, `(Proto)`, `(Demo)`, `(Rev 1)`. Elles s'affichent en pastilles et
 servent aux filtres. Les noms GoodTools (`Jeu (U) [!]`) sont lus aussi.
@@ -63,7 +63,7 @@ Un catalogue personnel liste vos propres fichiers, qu'aucun DAT ne connaît.
 2. **Ajouter des jeux au catalogue** : des fichiers, ou un dossier entier (un jeu par fichier, par sous-dossier, ou un
    seul pour tous).
 
-Retrolith calcule la taille et les sommes de chaque fichier et écrit le catalogue comme un vrai DAT, que vous pouvez
+Romstalgia calcule la taille et les sommes de chaque fichier et écrit le catalogue comme un vrai DAT, que vous pouvez
 réutiliser ailleurs. Ses jeux ont tout ce qu'ont les autres : fiche, ScreenScraper, notes, listes, synchronisation.
 
 Un **fichier inconnu** d'une autre collection peut aussi rejoindre un catalogue : clic droit sur sa ligne ›

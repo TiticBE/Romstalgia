@@ -4,7 +4,7 @@
 
 ## Several collections
 
-Retrolith handles as many collections as you like. Each has its DAT pack, its root folder, its lists and its devices.
+Romstalgia handles as many collections as you like. Each has its DAT pack, its root folder, its lists and its devices.
 The collection menu (next to its name) lets you:
 
 - switch between collections;
@@ -29,12 +29,12 @@ If the recognised format is wrong: collection menu › **File name format…**. 
 lists and ratings follow, and no file is moved.
 
 For TOSEC, **Layout on disk: one folder per DAT** (collection menu) chooses between one folder per DAT and the
-official tree. Changing your mind moves no file: repair then files according to the new choice. Retrolith offers the
+official tree. Changing your mind moves no file: repair then files according to the new choice. Romstalgia offers the
 layout it recognises on disk. How the tree is displayed (by machine or by DAT) is chosen separately, above the tree.
 
 ## Decoded game names
 
-Whatever the format, Retrolith reads from the game name: title, version, year, publisher, regions, languages,
+Whatever the format, Romstalgia reads from the game name: title, version, year, publisher, regions, languages,
 translations, media, and flags such as `[!]` (verified dump), `[a]` (alternate), `[b]` (bad dump), `[cr]` (crack), `[h]`
 (hack), `[t]` (trainer), `(Beta)`, `(Proto)`, `(Demo)`, `(Rev 1)`. They are shown as badges and used by the filters.
 GoodTools names (`Game (U) [!]`) are read too.
@@ -59,7 +59,7 @@ A personal catalog lists your own files, which no DAT knows.
    (`Atari ST\[STX]`).
 2. **Add games to the catalog**: files, or a whole folder (one game per file, per subfolder, or one for all).
 
-Retrolith computes each file's size and checksums and writes the catalog as a real DAT, which you can reuse elsewhere.
+Romstalgia computes each file's size and checksums and writes the catalog as a real DAT, which you can reuse elsewhere.
 Its games get everything the others have: details, ScreenScraper, ratings, lists, sync.
 
 An **unknown file** from another collection can join a catalog too: right-click its row › **Add to a personal

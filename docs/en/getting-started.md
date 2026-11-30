@@ -4,23 +4,23 @@
 
 ## Install
 
-1. Download `Retrolith-<version>-win-x64.zip` from the
-   [releases page](https://github.com/TiticBE/Retrolith/releases/latest).
-2. Unzip it into a folder you can write to (for example `C:\Retrolith`, not `C:\Program Files`).
-3. Run `Retrolith.exe`. If Windows shows "Windows protected your PC", click **More info** then **Run anyway** (see the
+1. Download `Romstalgia-<version>-win-x64.zip` from the
+   [releases page](https://github.com/TiticBE/Romstalgia/releases/latest).
+2. Unzip it into a folder you can write to (for example `C:\Romstalgia`, not `C:\Program Files`).
+3. Run `Romstalgia.exe`. If Windows shows "Windows protected your PC", click **More info** then **Run anyway** (see the
    [FAQ](faq.md)).
 
 The folder contains:
 
 | Item | Role |
 |---|---|
-| `Retrolith.exe` | The launcher, to open. |
+| `Romstalgia.exe` | The launcher, to open. |
 | `App\` | The application and its libraries. |
 | `Data\` | Your data: database, settings, media, backups, logs. Created on first launch. |
-| `portable.txt` | Keeps the data in `Data`. If deleted, Retrolith stores it in `%LOCALAPPDATA%\Retrolith`. |
-| `LICENSE.txt`, `THIRD-PARTY-NOTICES.txt` | License of Retrolith and of third-party components. |
+| `portable.txt` | Keeps the data in `Data`. If deleted, Romstalgia stores it in `%LOCALAPPDATA%\Romstalgia`. |
+| `LICENSE.txt`, `THIRD-PARTY-NOTICES.txt` | License of Romstalgia and of third-party components. |
 
-To move Retrolith, move the whole folder while Retrolith is closed.
+To move Romstalgia, move the whole folder while Romstalgia is closed.
 
 ## Create your first collection
 
@@ -38,7 +38,7 @@ From the welcome screen, or later from the collection menu › **Import DATs**:
 - **A file (zip, dat)…**: the pack as you downloaded it (zip), or a single DAT;
 - **A folder of DATs…**: an unpacked pack, subfolders included.
 
-Retrolith recognises the **naming format** (TOSEC, No-Intro or Other) and says so when the import ends. Re-importing a
+Romstalgia recognises the **naming format** (TOSEC, No-Intro or Other) and says so when the import ends. Re-importing a
 newer pack only reads the DATs that changed; added, removed and renamed games are logged, and your lists and ratings
 follow renamed games. An import never touches the collection's files.
 
@@ -48,8 +48,8 @@ Where to find DATs: the [TOSEC](https://www.tosecdev.org/), [No-Intro (Dat-o-Mat
 
 ## Choose the root folder
 
-**Choose the root folder of the collection…**: the folder holding your ROMs, or an empty folder where Retrolith will file
-them. A network drive is fine; if it drops during an operation, Retrolith waits for it to come back and resumes.
+**Choose the root folder of the collection…**: the folder holding your ROMs, or an empty folder where Romstalgia will file
+them. A network drive is fine; if it drops during an operation, Romstalgia waits for it to come back and resumes.
 
 ## First scan
 

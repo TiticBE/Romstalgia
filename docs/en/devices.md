@@ -2,7 +2,7 @@
 
 [← Contents](index.md)
 
-Retrolith copies your games to your devices and keeps track of what it put there. **Sync a device…** (toolbar) opens the
+Romstalgia copies your games to your devices and keeps track of what it put there. **Sync a device…** (toolbar) opens the
 profiles window: one profile per device, with its folder or network share, the lists to send and its options. The window
 only shows the options that kind of device supports.
 
@@ -12,10 +12,10 @@ only shows the options that kind of device supports.
 
 - **Only complete games** from the chosen lists are copied.
 - A **preview** shows what will be copied, replaced or removed, and the space needed.
-- Retrolith **only removes what it put there itself**; removed files go to `_Retrolith Trash` on the device.
+- Romstalgia **only removes what it put there itself**; removed files go to `_Romstalgia Trash` on the device.
 - A **reserve** of space (5% of the disk, between 2 and 10 GB) is left to the device for its cache, saves and
   screenshots.
-- **Changes on the device come back**: a favorite added or removed on the device is too in Retrolith; the side that
+- **Changes on the device come back**: a favorite added or removed on the device is too in Romstalgia; the side that
   changed since the last sync wins, and the preview shows it. **Play statistics** (sessions, time played, last played)
   are read back and shown in the game details.
 
@@ -35,7 +35,7 @@ Folder: the SD card, a disk, or the `\\RECALBOX\share` network share.
   files.
 - **BIOS**: the `bios` folder is checked against Recalbox's own list, and missing BIOS found in the collection are
   copied.
-- **Disk state…**: read without writing anything, it shows Retrolith's files, orphans from old syncs, copies made by hand
+- **Disk state…**: read without writing anything, it shows Romstalgia's files, orphans from old syncs, copies made by hand
   (to adopt into a list), unknown, missing or damaged files, and the space per machine. Clean-up is chosen file by file.
   Recalbox's own files (`gamelist.xml`, saves, BIOS…) are never touched.
 - Over the network, EmulationStation can be restarted at the end.
@@ -44,7 +44,7 @@ Folder: the SD card, a disk, or the `\\RECALBOX\share` network share.
 
 Set up like a Recalbox: `roms` folder or `\\BATOCERA\share`, each machine's folder under its Batocera name, `.m3u`,
 `gamelist.xml` with favorites and media, missing BIOS copied. Readable formats are taken from each system's `_info.txt`.
-Over the network, Retrolith reloads the game lists at the end, once **Enable public web access** is turned on in
+Over the network, Romstalgia reloads the game lists at the end, once **Enable public web access** is turned on in
 Batocera's developer options.
 
 ## MiSTer
@@ -56,8 +56,8 @@ lists. Missing BIOS are placed in the core's folder under the name it expects (`
 
 A LaunchBox profile (Windows) copies games into their platform's games folder and registers them in
 `Data\Platforms\<platform>.xml`; each list becomes a playlist, favorites the "Favorite" box, and media go into the image,
-video and manual folders. A game already in LaunchBox is reused as is. Retrolith refuses to write while LaunchBox or Big
-Box is running, and backs up each XML file before rewriting it (`Backups\Retrolith`).
+video and manual folders. A game already in LaunchBox is reused as is. Romstalgia refuses to write while LaunchBox or Big
+Box is running, and backs up each XML file before rewriting it (`Backups\Romstalgia`).
 
 ## SD card or USB drive
 
@@ -66,7 +66,7 @@ Running the copy again updates the card.
 
 ## Game saves
 
-At every sync Retrolith collects game saves from the device, never modifying anything there:
+At every sync Romstalgia collects game saves from the device, never modifying anything there:
 
 - **Recalbox**: cartridge saves (`.srm`), save states (`.state`…) with their screenshots, save disks, Amiberry states;
 - **Batocera** and **MiSTer**: saves and save states;

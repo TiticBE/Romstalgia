@@ -2,7 +2,7 @@
 
 [← Sommaire](index.md)
 
-Retrolith copie vos jeux sur vos appareils et garde la trace de ce qu'il y a mis. **Synchroniser un appareil…**
+Romstalgia copie vos jeux sur vos appareils et garde la trace de ce qu'il y a mis. **Synchroniser un appareil…**
 (barre d'outils) ouvre la fenêtre des profils : un profil par appareil, avec son dossier ou son partage réseau, les
 listes à y envoyer et ses options. La fenêtre n'affiche que les options que ce type d'appareil sait faire.
 
@@ -12,11 +12,11 @@ listes à y envoyer et ses options. La fenêtre n'affiche que les options que ce
 
 - **Seuls les jeux complets** des listes choisies sont copiés.
 - Un **aperçu** montre ce qui sera copié, remplacé ou retiré, et la place nécessaire.
-- Retrolith ne retire **que ce qu'il a mis lui-même** ; les fichiers retirés vont dans `_Retrolith Trash` sur
+- Romstalgia ne retire **que ce qu'il a mis lui-même** ; les fichiers retirés vont dans `_Romstalgia Trash` sur
   l'appareil.
 - Une **réserve** de place (5 % du disque, entre 2 et 10 Go) est laissée à l'appareil pour son cache, ses sauvegardes et
   ses captures.
-- **Ce qui change sur l'appareil revient** : un favori ajouté ou retiré sur l'appareil l'est aussi dans Retrolith ; le
+- **Ce qui change sur l'appareil revient** : un favori ajouté ou retiré sur l'appareil l'est aussi dans Romstalgia ; le
   côté qui a changé depuis la dernière synchronisation l'emporte, et l'aperçu le montre. Les **statistiques de jeu**
   (parties, temps joué, dernière partie) sont relues et s'affichent sur la fiche.
 
@@ -38,7 +38,7 @@ Dossier : la carte SD, un disque, ou le partage réseau `\\RECALBOX\share`.
   fichiers `.core.cfg`.
 - **BIOS** : vérification du dossier `bios` d'après la liste de Recalbox, et copie des BIOS manquants trouvés dans la
   collection.
-- **État du disque…** : relu sans rien écrire, il montre les fichiers de Retrolith, les orphelins d'anciennes
+- **État du disque…** : relu sans rien écrire, il montre les fichiers de Romstalgia, les orphelins d'anciennes
   synchronisations, les copies faites à la main (à adopter dans une liste), les fichiers inconnus, manquants ou abîmés et
   la place par machine. Le ménage se choisit fichier par fichier. Les fichiers de Recalbox (`gamelist.xml`, sauvegardes,
   BIOS…) ne sont jamais touchés.
@@ -48,7 +48,7 @@ Dossier : la carte SD, un disque, ou le partage réseau `\\RECALBOX\share`.
 
 Se règle comme une Recalbox : dossier `roms` ou partage `\\BATOCERA\share`, dossier de chaque machine sous son nom
 Batocera, `.m3u`, `gamelist.xml` avec favoris et médias, BIOS manquants copiés. Les formats lus sont pris dans le
-`_info.txt` de chaque système. Sur le réseau, Retrolith recharge les listes de jeux à la fin, une fois **Enable public
+`_info.txt` de chaque système. Sur le réseau, Romstalgia recharge les listes de jeux à la fin, une fois **Enable public
 web access** activé dans les options développeur de Batocera.
 
 ## MiSTer
@@ -60,9 +60,9 @@ liste de jeux. Les BIOS manquants sont posés dans le dossier du cœur sous le n
 
 Un profil LaunchBox (Windows) copie les jeux dans le dossier de jeux de leur plateforme et les inscrit dans
 `Data\Platforms\<plateforme>.xml` ; chaque liste devient une playlist, les favoris la case « Favori », les médias vont
-dans les dossiers d'images, de vidéos et de manuels. Un jeu déjà dans LaunchBox est repris tel quel. Retrolith refuse
+dans les dossiers d'images, de vidéos et de manuels. Un jeu déjà dans LaunchBox est repris tel quel. Romstalgia refuse
 d'écrire pendant que LaunchBox ou Big Box tourne, et sauvegarde chaque fichier XML avant de le réécrire
-(`Backups\Retrolith`).
+(`Backups\Romstalgia`).
 
 ## Carte SD ou clé USB
 
@@ -71,7 +71,7 @@ en zips ou décompressés. Relancer la copie met la carte à jour.
 
 ## Sauvegardes des jeux
 
-À chaque synchronisation, Retrolith relève les sauvegardes des jeux sur l'appareil, sans jamais rien y modifier :
+À chaque synchronisation, Romstalgia relève les sauvegardes des jeux sur l'appareil, sans jamais rien y modifier :
 
 - **Recalbox** : sauvegardes de cartouche (`.srm`), instantanés (`.state`…) avec leur capture, disquettes de
   sauvegarde, instantanés d'Amiberry ;

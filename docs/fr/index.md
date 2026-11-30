@@ -1,8 +1,8 @@
-# Guide de l'utilisateur de Retrolith
+# Guide de l'utilisateur de Romstalgia
 
 **[English](../en/index.md)** · Français
 
-Retrolith gère des collections de jeux rétro : il compare vos fichiers aux catalogues de référence (les fichiers DAT),
+Romstalgia gère des collections de jeux rétro : il compare vos fichiers aux catalogues de référence (les fichiers DAT),
 range ce qui doit l'être, récupère les infos et les médias des jeux, et copie vos sélections sur vos appareils.
 
 ## Sommaire
@@ -29,7 +29,7 @@ range ce qui doit l'être, récupère les infos et les médias des jeux, et copi
 |---|---|
 | **DAT** | Fichier qui liste les jeux d'une machine avec, pour chaque fichier, sa taille et ses sommes (CRC32, MD5, SHA1). TOSEC, No-Intro, Redump, MAME et FinalBurn Neo publient les leurs. |
 | **Pack** | Ensemble de DATs publié d'un coup (un zip ou un dossier). |
-| **Collection** | Dans Retrolith : un pack de DATs (ou des catalogues personnels), un dossier racine où sont vos fichiers, ses listes et ses appareils. |
+| **Collection** | Dans Romstalgia : un pack de DATs (ou des catalogues personnels), un dossier racine où sont vos fichiers, ses listes et ses appareils. |
 | **Titre / jeu** | Une entrée d'un DAT. Un jeu peut avoir plusieurs fichiers (disquettes, pistes, ROMs d'arcade). |
 | **Complet** | Tous les fichiers du jeu sont présents, au bon nom et à la bonne place. |
 | **À ranger** | Les fichiers sont là, mais mal nommés ou mal placés. La réparation les range. |

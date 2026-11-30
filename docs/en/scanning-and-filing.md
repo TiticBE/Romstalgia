@@ -48,7 +48,7 @@ remaining titles. A folder already analysed is analysed again quickly, even over
 - unknown files can be set aside in `_Unknown`.
 
 The same preview comes before any file is touched. Every deletion goes through the Windows recycle bin (or
-`_Retrolith Trash` on a network drive, which has no recycle bin). Each action is recorded in the **File log** (toolbar).
+`_Romstalgia Trash` on a network drive, which has no recycle bin). Each action is recorded in the **File log** (toolbar).
 
 ## Completing from another collection
 
@@ -70,5 +70,5 @@ reported. Collection menu › **Check integrity (next machine)** runs it right a
 
 ## Disks modified by a game
 
-A game launched straight from its folder may write to its disk. Retrolith recognises it on scan ("Disk modified by the
+A game launched straight from its folder may write to its disk. Romstalgia recognises it on scan ("Disk modified by the
 game") instead of counting it as unknown. Repair keeps it as the game's save before putting back the right copy.
