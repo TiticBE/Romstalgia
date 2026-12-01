@@ -59,10 +59,16 @@ collection menu › **Arcade set type…**. **Repair never changes the set type*
 
 ### What Romstalgia understands
 
-- parents and clones, shared ROMs, BIOS and devices, CHD disks (`<game>\<disk>.chd`);
+- parents and clones, shared ROMs, BIOS and devices, CHD disks (`<game>\<disk>.chd`); a CHD dropped through
+  **Add ROMs…** is recognised by its header and filed in its place;
 - a ROM marked `nodump` is never required;
 - a game missing its BIOS, a device or a CHD is partial, and its row says which ("Missing neogeo");
-- BIOS and devices are not games: they are counted separately, in the "BIOS and devices" badge.
+- BIOS and devices are not games: they are counted separately, in the "BIOS and devices" badge;
+- **sound samples**: some old games (Space Invaders, Zaxxon…) play recorded sounds, kept apart in `samples\<set>.zip`.
+  Romstalgia looks for them in a `samples` folder at the collection root, otherwise next to it (like `roms` and `samples`
+  in MAME's folder, or a "MAME 0.286 Samples" folder); a zip is recognised by its name and its `.wav` files. Without them
+  the game starts but some sounds stay silent: it stays **complete**, and its row says "Without its sound samples
+  (invaders.zip)". The `samples` folder at the root is not scanned.
 
 ### To a Recalbox
 
@@ -73,4 +79,8 @@ are listed in the `gamelist.xml` of `mame`. The core is written in the folder's 
 BIOS, devices, parent (for split sets) and CHDs. A game missing its BIOS or CHD is not copied, and the preview says so. A game present in two arcade collections is sent once
 (FinalBurn Neo first, then the most recent MAME version).
 
-Not handled yet: converting from one set type to another, software lists, sound samples.
+The sound samples of a game sent go where its core looks for them: `bios\mame\samples` for MAME (`mame2003-plus\samples`
+and `fbneo\samples` under `bios` for MAME 2003-Plus and FBNeo). They appear with the BIOS in the preview and are copied
+like them (the profile's "Copy to the bios folder the missing BIOS and sound samples…" box), never replaced.
+
+Not handled yet: converting from one set type to another, software lists, sound samples to LaunchBox.

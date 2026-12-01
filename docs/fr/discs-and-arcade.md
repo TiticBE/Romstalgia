@@ -61,11 +61,17 @@ ROM d'un zip d'arcade.
 
 ### Ce que Romstalgia comprend
 
-- parents et clones, ROMs partagées, BIOS et périphériques, disques CHD (`<jeu>\<disque>.chd`) ;
+- parents et clones, ROMs partagées, BIOS et périphériques, disques CHD (`<jeu>\<disque>.chd`) ; un CHD déposé par
+  **Ajouter des ROMs…** est reconnu par son en-tête et rangé à sa place ;
 - une ROM marquée `nodump` n'est jamais exigée ;
 - un jeu à qui il manque son BIOS, un périphérique ou un CHD est partiel, et sa ligne dit lequel (« Il manque
   neogeo ») ;
-- les BIOS et périphériques ne sont pas des jeux : ils sont comptés à part, dans la pastille « BIOS et devices ».
+- les BIOS et périphériques ne sont pas des jeux : ils sont comptés à part, dans la pastille « BIOS et devices » ;
+- **échantillons sonores** : certains jeux anciens (Space Invaders, Zaxxon…) jouent des sons enregistrés, rangés à part
+  dans `samples\<set>.zip`. Romstalgia les cherche dans un dossier `samples` à la racine de la collection, sinon à côté
+  d'elle (comme `roms` et `samples` dans le dossier de MAME, ou un dossier « MAME 0.286 Samples ») ; un zip est reconnu à
+  son nom et à ses `.wav`. Sans eux le jeu se lance mais reste muet sur certains effets : il reste **complet**, et sa
+  ligne dit « Sans ses échantillons sonores (invaders.zip) ». Le dossier `samples` de la racine n'est pas scanné.
 
 ### Vers une Recalbox
 
@@ -76,4 +82,8 @@ Recalbox 11, et sont décrits dans le `gamelist.xml` de `mame`. Le cœur est éc
 à qui il manque son BIOS ou son CHD n'est pas copié, et l'aperçu le dit. Un même jeu présent dans deux collections
 d'arcade n'est envoyé qu'une fois (FinalBurn Neo d'abord, puis la version de MAME la plus récente).
 
-Pas encore gérés : conversion d'un type de set à l'autre, software lists, échantillons sonores.
+Les échantillons sonores d'un jeu envoyé vont où son cœur les cherche : `bios\mame\samples` pour MAME (`mame2003-plus\samples`
+et `fbneo\samples` sous `bios` pour MAME 2003-Plus et FBNeo). Ils figurent avec les BIOS dans l'aperçu et sont copiés
+comme eux (case « Copier dans le dossier bios les BIOS et échantillons sonores manquants… » du profil), jamais remplacés.
+
+Pas encore gérés : conversion d'un type de set à l'autre, software lists, échantillons sonores vers LaunchBox.
