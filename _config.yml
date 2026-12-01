@@ -2,6 +2,8 @@
 title: Romstalgia
 description: A retro game collection manager for Windows, based on DAT files.
 lang: en
+# Compteur de visites GoatCounter (sans cookie) : code du compte, https://<code>.goatcounter.com ; vide = pas de comptage.
+goatcounter: titi
 markdown: kramdown
 kramdown:
   input: GFM
