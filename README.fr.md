@@ -13,22 +13,19 @@ Romstalgia est gratuit. Il ne contient et ne télécharge aucun jeu : il gère l
 
 ## Ce qu'il fait
 
-- **Toutes les sortes de DATs** : TOSEC, No-Intro, Redump (pistes `.cue`/`.bin`, jeux sur plusieurs disques, CHD),
-  MAME et FinalBurn Neo (parents, clones, BIOS, sets split, merged ou non-merged), GoodTools, DATs WHDLoad, et vos
-  propres catalogues. Le format des noms est reconnu tout seul à l'import.
-- **Scan rapide** des dossiers, des zips et des 7z : chaque jeu est complet, à ranger, partiel ou manquant ; les
-  fichiers inconnus et les doublons sont comptés.
-- **Rangement sûr** : « Ajouter des ROMs… » et « Réparer la collection… » montrent un aperçu avant de toucher au moindre
-  fichier ; chaque zip est vérifié avant de remplacer l'ancien, et rien n'est effacé sans passer par la corbeille.
-- **Conversion cue/bin ↔ CHD** avec chdman, vérifiée face au DAT.
-- **Infos et médias** depuis ScreenScraper (compte gratuit) : résumé, genres, note, boîtes, captures, manuels ; ou vos
-  propres images.
-- **Listes** : favoris, listes personnelles et listes intelligentes par règles (genre, note, « jamais joué »,
-  « tient sur 64 Go »…).
-- **Synchronisation** avec Recalbox, Batocera, MiSTer et LaunchBox : jeux, `gamelist.xml`, `.m3u` des jeux sur plusieurs
-  disques, médias, BIOS manquants, émulateur par machine ou par jeu ; favoris, statistiques de jeu et sauvegardes
-  reviennent dans Romstalgia.
-- **Interface en français et en anglais**, sauvegardes de la base, dossier de données partagé entre plusieurs PC.
+Romstalgia est un gestionnaire de ROMs : il compare vos fichiers aux DATs de référence, vous montre ce que vous avez et
+ce qui manque, et met votre collection en ordre.
+
+- **Vérifier** : vos dossiers, zips et 7z sont comparés aux DATs de TOSEC, No-Intro, Redump, MAME et d'autres, ou à vos
+  propres catalogues. Chaque jeu est complet, à ranger, partiel ou manquant ; les fichiers inconnus et les doublons sont
+  listés.
+- **Ranger sans risque** : « Ajouter des ROMs… » et « Réparer la collection… » renomment et rangent vos fichiers comme
+  le DAT l'attend, toujours après un aperçu, et rien n'est effacé sans passer par la corbeille.
+- **Savoir ce qui manque** : voyez où en est chaque collection et chaque machine, et exportez les titres manquants en
+  fixdat.
+
+Aussi au programme : infos et jaquettes depuis ScreenScraper, listes, et copie de vos jeux vers une Recalbox, une
+Batocera, un MiSTer ou LaunchBox. Tout est expliqué dans le [guide de l'utilisateur](docs/fr/index.md).
 
 | | |
 |---|---|

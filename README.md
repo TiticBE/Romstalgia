@@ -13,20 +13,18 @@ Romstalgia is free. It contains and downloads no games: it manages the copies yo
 
 ## What it does
 
-- **Every kind of DAT**: TOSEC, No-Intro, Redump (`.cue`/`.bin` tracks, multi-disc games, CHD), MAME and FinalBurn Neo
-  (parents, clones, BIOS, split, merged or non-merged sets), GoodTools, WHDLoad DATs, and your own catalogs. The naming
-  format is recognised on import.
-- **Fast scan** of folders, zips and 7z archives: each game is complete, to be filed, partial or missing; unknown files
-  and duplicates are counted.
-- **Safe filing**: "Add ROMs…" and "Repair the collection…" show a preview before touching any file; every zip is
-  verified before it replaces the old one, and nothing is deleted without going through the recycle bin.
-- **cue/bin ↔ CHD conversion** with chdman, checked against the DAT.
-- **Info and media** from ScreenScraper (free account): summary, genres, rating, boxes, screenshots, manuals; or your
-  own images.
-- **Lists**: favorites, personal lists and rule-based smart lists (genre, rating, "never played", "fits in 64 GB"…).
-- **Sync** with Recalbox, Batocera, MiSTer and LaunchBox: games, `gamelist.xml`, `.m3u` for multi-disc games, media,
-  missing BIOS, emulator per machine or per game; favorites, play statistics and save files come back into Romstalgia.
-- **English and French interface**, database backups, a data folder shared between several PCs.
+Romstalgia is a ROM manager: it checks your files against reference DATs, shows what you have and what is missing, and
+puts your collection in order.
+
+- **Check**: your folders, zips and 7z archives are compared with TOSEC, No-Intro, Redump, MAME and other DATs, or with
+  your own catalogs. Each game is complete, to be filed, partial or missing; unknown files and duplicates are listed.
+- **File safely**: "Add ROMs…" and "Repair the collection…" rename and sort your files the way the DAT expects, always
+  after a preview, and nothing is deleted without going through the recycle bin.
+- **Know what is missing**: see how complete each collection and each machine is, and export the missing titles as a
+  fixdat.
+
+Also included: game info and covers from ScreenScraper, lists, and copying your games to a Recalbox, Batocera, MiSTer
+or LaunchBox. Everything is explained in the [user guide](docs/en/index.md).
 
 | | |
 |---|---|
