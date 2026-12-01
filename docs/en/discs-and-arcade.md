@@ -66,10 +66,11 @@ collection menu › **Arcade set type…**. **Repair never changes the set type*
 
 ### To a Recalbox
 
-Each arcade collection goes to the core expecting its MAME version, recognised from the DAT: recent MAME →
-`mame_latest`, MAME 0.78 or 2003-Plus → `mame2003_plus`, 0.139 → `mame2010`, FinalBurn Neo → `fbneo`… The core is
-written in the folder's `.recalbox.conf`. A game takes along its BIOS, devices, parent (for split sets) and CHDs. A game
-missing its BIOS or CHD is not copied, and the preview says so. A game present in two arcade collections is sent once
+Each arcade collection goes to the core expecting its MAME version, recognised from the DAT: MAME 0.287 →
+`mame_latest`, 0.278 → `mame_old`, MAME 0.78 or 2003-Plus → `mame2003_plus`, FinalBurn Neo → `fbneo`… MAME games go in
+the subfolder of their version (`mame\mame0287`, `mame\mame0278`…), the only one that version reads on a Recalbox 11, and
+are listed in the `gamelist.xml` of `mame`. The core is written in the folder's `.recalbox.conf`. A game takes along its
+BIOS, devices, parent (for split sets) and CHDs. A game missing its BIOS or CHD is not copied, and the preview says so. A game present in two arcade collections is sent once
 (FinalBurn Neo first, then the most recent MAME version).
 
 Not handled yet: converting from one set type to another, software lists, sound samples.

@@ -69,9 +69,10 @@ ROM d'un zip d'arcade.
 
 ### Vers une Recalbox
 
-Chaque collection d'arcade va au cœur qui attend sa version de MAME, reconnu d'après le DAT : MAME récent →
-`mame_latest`, MAME 0.78 ou 2003-Plus → `mame2003_plus`, 0.139 → `mame2010`, FinalBurn Neo → `fbneo`… Le cœur est écrit
-dans le `.recalbox.conf` du dossier. Un jeu emmène son BIOS, ses périphériques, son parent (en split) et ses CHD. Un jeu
+Chaque collection d'arcade va au cœur qui attend sa version de MAME, reconnu d'après le DAT : MAME 0.287 →
+`mame_latest`, 0.278 → `mame_old`, MAME 0.78 ou 2003-Plus → `mame2003_plus`, FinalBurn Neo → `fbneo`… Les jeux MAME vont
+dans le sous-dossier de leur version (`mame\mame0287`, `mame\mame0278`…), le seul que cette version lise sur une
+Recalbox 11, et sont décrits dans le `gamelist.xml` de `mame`. Le cœur est écrit dans le `.recalbox.conf` du dossier. Un jeu emmène son BIOS, ses périphériques, son parent (en split) et ses CHD. Un jeu
 à qui il manque son BIOS ou son CHD n'est pas copié, et l'aperçu le dit. Un même jeu présent dans deux collections
 d'arcade n'est envoyé qu'une fois (FinalBurn Neo d'abord, puis la version de MAME la plus récente).
 
