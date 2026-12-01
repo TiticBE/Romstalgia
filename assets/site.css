@@ -62,12 +62,34 @@ nav a.cta:hover { background: #1D4ED8; }
 .content { padding-top: 40px; padding-bottom: 56px; position: relative; }
 .content h1 { font-size: 40px; line-height: 1.15; margin: 0 0 8px; color: var(--ink); letter-spacing: -.5px; }
 @media (prefers-color-scheme: dark) { .content h1 { color: #fff; } }
-.home .content h1 {
-  font-size: 56px; letter-spacing: -1px;
-  background: var(--brand); -webkit-background-clip: text; background-clip: text; color: transparent;
+/* Accueil : le bandeau remplace le titre du README, sa ligne de langues (le bouton FR/EN de la barre suffit) et son
+   paragraphe de présentation (dit par l'accroche) ; reste la phrase « gratuit, aucun jeu ». */
+.home .glow { display: none; }
+.home .content > h1:first-child,
+.home .content > h1:first-child + p,
+.home .content > h1:first-child + p + p { display: none; }
+.home .content > h1:first-child + p + p + p { margin-top: 0; font-size: 17px; color: var(--muted); }
+
+.hero {
+  background: radial-gradient(120% 140% at 100% 0%, rgba(147, 51, 234, .45), transparent 55%),
+              radial-gradient(90% 120% at 0% 100%, rgba(37, 99, 235, .40), transparent 60%),
+              var(--ink);
+  color: #E2E8F0;
 }
-.home .content h1 + p { color: var(--muted); font-size: 14px; }
-.home .content h1 + p + p { font-size: 19px; max-width: 760px; }
+.hero-inner { max-width: 1040px; margin: 0 auto; padding: 56px 24px 60px; display: flex; align-items: center; gap: 40px; }
+.hero-icon { width: 132px; height: 132px; flex: none; filter: drop-shadow(0 18px 30px rgba(0, 0, 0, .45)); }
+.hero .eyebrow { margin: 0 0 6px; font-size: 14px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; color: #A5B4FC; }
+.hero h1 { margin: 0; font-size: 60px; line-height: 1.05; letter-spacing: -1.5px; color: #FFFFFF; }
+.hero .brand-accent { color: #C084FC; }
+.hero .pitch { margin: 14px 0 22px; font-size: 20px; line-height: 1.5; max-width: 640px; color: #CBD5E1; }
+.hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; padding: 12px 22px; border-radius: 10px; font-weight: 600; font-size: 16px; }
+.btn:hover { text-decoration: none; }
+.btn-primary { background: #2563EB; color: #FFFFFF; box-shadow: 0 8px 20px rgba(37, 99, 235, .35); }
+.btn-primary:hover { background: #1D4ED8; }
+.btn-ghost { color: #E2E8F0; border: 1px solid #475569; }
+.btn-ghost:hover { background: rgba(255, 255, 255, .08); }
+.hero-meta { margin: 16px 0 0; font-size: 14px; color: #94A3B8; }
 .content h2 {
   font-size: 26px; margin: 48px 0 14px; padding-bottom: 8px; color: var(--text);
   border-bottom: 2px solid var(--line);
@@ -101,7 +123,16 @@ footer { border-top: 1px solid var(--line); background: var(--surface); }
 .foot-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 18px; padding-bottom: 18px; color: var(--muted); font-size: 14px; }
 
 @media (max-width: 700px) {
-  .home .content h1 { font-size: 40px; }
+  .hero-inner { flex-direction: column; align-items: flex-start; gap: 20px; padding: 32px 20px 40px; }
+  .hero-icon { width: 84px; height: 84px; }
+  .hero h1 { font-size: 44px; }
+  .hero .pitch { font-size: 17px; }
+  .bar-inner { padding: 8px 16px; gap: 8px; }
+  nav a { padding: 5px 9px; font-size: 14px; }
   .content h1 { font-size: 30px; }
   .home table td { display: block; width: 100%; }
+}
+/* Téléphone : la barre tient sur une ligne ; les discussions restent accessibles depuis la page d'accueil et le guide. */
+@media (max-width: 440px) {
+  nav a[href*="discussions"] { display: none; }
 }

@@ -50,6 +50,23 @@
     </div>
   </header>
   <div class="glow"></div>
+  {%- if home %}
+  <section class="hero">
+    <div class="hero-inner">
+      <img class="hero-icon" src="{{ '/images/romstalgia-icon.svg' | relative_url }}" alt="" width="132" height="132">
+      <div class="hero-text">
+        <p class="eyebrow">{% if fr %}Gestionnaire de collections de jeux rétro pour Windows{% else %}Retro game collection manager for Windows{% endif %}</p>
+        <h1>Rom<span class="brand-accent">stalgia</span></h1>
+        <p class="pitch">{% if fr %}Vérifiez vos ROMs d'après TOSEC, No-Intro, Redump et MAME, rangez-les proprement et envoyez-les vers Recalbox, Batocera, MiSTer ou LaunchBox.{% else %}Check your ROMs against TOSEC, No-Intro, Redump and MAME, file them cleanly, and send them to Recalbox, Batocera, MiSTer or LaunchBox.{% endif %}</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/TiticBE/Romstalgia/releases/latest">{% if fr %}Télécharger pour Windows{% else %}Download for Windows{% endif %}</a>
+          <a class="btn btn-ghost" href="{{ guide_url | relative_url }}">{% if fr %}Lire le guide{% else %}Read the guide{% endif %}</a>
+        </div>
+        <p class="hero-meta">{% if fr %}Gratuit · Portable · Windows 10 et 11 · Français et anglais{% else %}Free · Portable · Windows 10 and 11 · English and French{% endif %}</p>
+      </div>
+    </div>
+  </section>
+  {%- endif %}
   <main class="content">
 {{ content }}
   </main>
