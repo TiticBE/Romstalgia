@@ -1,0 +1,24 @@
+# Site GitHub Pages du dépôt public : les pages Markdown (README, guide) sont mises en forme par _layouts/default.html.
+title: Romstalgia
+description: A retro game collection manager for Windows, based on DAT files.
+lang: en
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+  - jekyll-sitemap
+relative_links:
+  enabled: true
+  collections: false
+titles_from_headings:
+  strip_title: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
