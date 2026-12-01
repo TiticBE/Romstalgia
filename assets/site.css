@@ -47,10 +47,8 @@ a:hover { text-decoration: underline; }
 .bar-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; font-size: 19px; letter-spacing: .2px; }
 .brand:hover { text-decoration: none; }
-.mark {
-  display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 8px;
-  background: linear-gradient(90deg, #2563EB, #9333EA); color: #fff; font-size: 17px;
-}
+.mark { width: 32px; height: 32px; display: block; }
+.brand-accent { color: #C084FC; }
 nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
 nav a { color: #CBD5E1; padding: 6px 12px; border-radius: 8px; font-size: 15px; }
 nav a:hover { color: #fff; background: rgba(255,255,255,.08); text-decoration: none; }
