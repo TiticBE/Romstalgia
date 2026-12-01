@@ -39,7 +39,7 @@
 <body class="{% if home %}home{% else %}guide{% endif %}">
   <header class="bar">
     <div class="bar-inner">
-      <a class="brand" href="{{ home_url | relative_url }}"><img class="mark" src="{{ '/images/romstalgia-icon.svg' | relative_url }}" alt="" width="32" height="32">Rom<span class="brand-accent">stalgia</span></a>
+      <a class="brand" href="{{ home_url | relative_url }}"><img class="mark" src="{{ '/images/romstalgia-icon.svg' | relative_url }}" alt="" width="32" height="32"><span>Rom<span class="brand-accent">stalgia</span></span></a>
       <nav>
         <a href="{{ guide_url | relative_url }}">{% if fr %}Guide{% else %}User guide{% endif %}</a>
         <a href="{{ faq_url | relative_url }}">FAQ</a>
