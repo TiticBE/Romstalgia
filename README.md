@@ -9,6 +9,8 @@ LaunchBox.
 
 Romstalgia is free. It contains and downloads no games: it manages the copies you own.
 
+<a href="https://alternativeto.net/software/romstalgia/about/?utm_source=badge&utm_medium=referral" target="_blank"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Romstalgia | AlternativeTo" width="244" height="79" /></a>
+
 ![Romstalgia: a TOSEC collection, its tree and a DAT's games](images/main.en.png)
 
 ## What it does

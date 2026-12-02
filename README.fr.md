@@ -9,6 +9,8 @@ Recalbox, une Batocera, un MiSTer ou dans LaunchBox.
 
 Romstalgia est gratuit. Il ne contient et ne télécharge aucun jeu : il gère les copies que vous possédez.
 
+<a href="https://alternativeto.net/software/romstalgia/about/?utm_source=badge&utm_medium=referral" target="_blank"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Romstalgia | AlternativeTo" width="244" height="79" /></a>
+
 ![Romstalgia : une collection TOSEC, son arborescence et les jeux d'un DAT](images/main.fr.png)
 
 ## Ce qu'il fait
