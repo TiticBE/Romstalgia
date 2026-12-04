@@ -4,8 +4,7 @@ English · **[Français](README.fr.md)**
 
 **A retro game collection manager for Windows.** Romstalgia checks your ROMs against reference catalogs (DAT files from
 TOSEC, No-Intro, Redump, MAME, FinalBurn Neo…) or your own catalogs, tells you what is complete, misplaced, missing or
-unknown, files everything into the official zips, and copies your games to a Recalbox, a Batocera, a MiSTer or
-LaunchBox.
+unknown, and files everything into the official zips.
 
 Romstalgia is free. It contains and downloads no games: it manages the copies you own.
 
@@ -25,15 +24,13 @@ puts your collection in order.
 - **Know what is missing**: see how complete each collection and each machine is, and export the missing titles as a
   fixdat.
 
-Also included: game info and covers from ScreenScraper, lists, and copying your games to a Recalbox, Batocera, MiSTer
-or LaunchBox. Everything is explained in the [user guide](docs/en/index.md).
+Also included: game info and covers from ScreenScraper, lists, and copying your games to a
+console or a frontend. Everything is explained in the [user guide](docs/en/index.md).
 
 | | |
 |---|---|
 | ![Grid view with ScreenScraper covers](images/grid.en.png) | ![Status of all collections](images/collections.en.png) |
 | **Grid view**: covers, or the game's media drawn by Romstalgia | **Status of all collections** at a glance |
-| ![Syncing a Recalbox](images/sync.en.png) | |
-| **Sync a device**: lists, `gamelist.xml`, `.m3u`, BIOS, emulators | |
 
 ## Download and install
 

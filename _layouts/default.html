@@ -24,13 +24,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if home %}Romstalgia · {% if fr %}gestionnaire de collections de jeux rétro{% else %}retro game collection manager{% endif %}{% else %}{{ page.title }} · Romstalgia{% endif %}</title>
-  <meta name="description" content="{% if fr %}Gestionnaire de collections de jeux rétro pour Windows, d'après les DATs (TOSEC, No-Intro, Redump, MAME…).{% else %}{{ site.description }}{% endif %}">
-  <link rel="alternate" hreflang="{% if fr %}en{% else %}fr{% endif %}" href="{{ other_url | absolute_url }}">
+  {%- if home -%}
+    {%- capture page_title -%}Romstalgia · {% if fr %}gestionnaire de collections de jeux rétro{% else %}retro game collection manager{% endif %}{%- endcapture -%}
+  {%- else -%}
+    {%- capture page_title -%}{{ page.title }} · Romstalgia{%- endcapture -%}
+  {%- endif -%}
+  {%- if fr -%}
+    {%- assign page_description = "Romstalgia est un gestionnaire de ROMs gratuit pour Windows : il compare vos jeux rétro aux DATs de TOSEC, No-Intro, Redump, MAME et FinalBurn Neo, montre ce qui manque et range vos fichiers." -%}
+    {%- assign en_url = other_url -%}{%- assign fr_url = page.url -%}
+  {%- else -%}
+    {%- assign page_description = "Romstalgia is a free ROM manager for Windows: it checks your retro games against TOSEC, No-Intro, Redump, MAME and FinalBurn Neo DATs, shows what is missing and files your ROMs." -%}
+    {%- assign en_url = page.url -%}{%- assign fr_url = other_url -%}
+  {%- endif %}
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_description }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+  <link rel="alternate" hreflang="fr" href="{{ fr_url | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ en_url | absolute_url }}">
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
   <link rel="icon" href="{{ '/images/romstalgia-icon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
-  <meta property="og:image" content="{{ '/images/romstalgia-icon.png' | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Romstalgia">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_description }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:locale" content="{% if fr %}fr_FR{% else %}en_US{% endif %}">
+  <meta property="og:image" content="{% if fr %}{{ '/images/main.fr.png' | absolute_url }}{% else %}{{ '/images/main.en.png' | absolute_url }}{% endif %}">
+  <meta name="twitter:card" content="summary_large_image">
+  {%- if home %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Romstalgia",
+    "url": "{{ '/' | absolute_url }}",
+    "description": {{ page_description | jsonify }},
+    "inLanguage": "{% if fr %}fr{% else %}en{% endif %}",
+    "applicationCategory": "UtilitiesApplication",
+    "applicationSubCategory": "{% if fr %}Gestionnaire de ROMs{% else %}ROM manager{% endif %}",
+    "operatingSystem": "Windows 10, Windows 11",
+    "downloadUrl": "https://github.com/TiticBE/Romstalgia/releases/latest",
+    "image": "{{ '/images/romstalgia-icon.png' | absolute_url }}",
+    "screenshot": "{% if fr %}{{ '/images/main.fr.png' | absolute_url }}{% else %}{{ '/images/main.en.png' | absolute_url }}{% endif %}",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+    "author": { "@type": "Person", "name": "Thierry Cardon" },
+    "sameAs": [
+      "https://github.com/TiticBE/Romstalgia",
+      "https://alternativeto.net/software/romstalgia/about/"
+    ]
+  }
+  </script>
+  {%- endif %}
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {%- if site.goatcounter %}
   <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

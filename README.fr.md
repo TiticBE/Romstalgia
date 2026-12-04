@@ -4,8 +4,7 @@
 
 **Gestionnaire de collections de jeux rétro pour Windows.** Romstalgia compare vos ROMs aux catalogues de référence
 (fichiers DAT de TOSEC, No-Intro, Redump, MAME, FinalBurn Neo…) ou à vos propres catalogues, vous dit ce qui est
-complet, mal rangé, manquant ou inconnu, range vos fichiers dans les zips officiels, et copie vos jeux sur une
-Recalbox, une Batocera, un MiSTer ou dans LaunchBox.
+complet, mal rangé, manquant ou inconnu, et range vos fichiers dans les zips officiels.
 
 Romstalgia est gratuit. Il ne contient et ne télécharge aucun jeu : il gère les copies que vous possédez.
 
@@ -26,15 +25,13 @@ ce qui manque, et met votre collection en ordre.
 - **Savoir ce qui manque** : voyez où en est chaque collection et chaque machine, et exportez les titres manquants en
   fixdat.
 
-Aussi au programme : infos et jaquettes depuis ScreenScraper, listes, et copie de vos jeux vers une Recalbox, une
-Batocera, un MiSTer ou LaunchBox. Tout est expliqué dans le [guide de l'utilisateur](docs/fr/index.md).
+Aussi au programme : infos et jaquettes depuis ScreenScraper, listes, et copie de vos jeux vers une
+console ou un frontend. Tout est expliqué dans le [guide de l'utilisateur](docs/fr/index.md).
 
 | | |
 |---|---|
 | ![Grille avec les jaquettes ScreenScraper](images/grid.fr.png) | ![État de toutes les collections](images/collections.fr.png) |
 | **Grille** : jaquettes, ou le support du jeu dessiné par Romstalgia | **État de toutes les collections** d'un coup d'œil |
-| ![Synchroniser une Recalbox](images/sync.fr.png) | |
-| **Synchroniser un appareil** : listes, `gamelist.xml`, `.m3u`, BIOS, émulateurs | |
 
 ## Télécharger et installer
 
