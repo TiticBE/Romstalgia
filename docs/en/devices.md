@@ -6,6 +6,13 @@ Romstalgia copies your games to your devices and keeps track of what it put ther
 profiles window: one profile per device, with its folder or network share, the lists to send and its options. The window
 only shows the options that kind of device supports.
 
+Devices are **shared by all collections**: one profile takes lists from any collection ("TOSEC › Favorites", "MAME ›
+Arcade"), whichever collection is open. A game present in two collections is copied only once.
+
+The **folder of each machine** on the device is suggested from the machine or DAT name ("Atari ST - Peter Putnik - HD
+Adaptations" goes to `atarist`). Type it in its field or pick it with the button next to it, from the known folders
+("Atari ST — atarist") and those already on the device. Empty: the machine is not copied.
+
 ![Syncing a Recalbox](../../images/sync.en.png)
 
 ## Common principles
@@ -33,6 +40,10 @@ Folder: the SD card, a disk, or the `\\RECALBOX\share` network share.
   by hand is kept, and reported.
 - Core **options** (machine model: Atari ST, Amiga, Thomson, Atari 8-bit…), per machine or per game, in `.core.cfg`
   files.
+- **Atari ST hard-disk games** (Peter Putnik's adaptations…): recognized from their files, they are sent in a form
+  hatariB launches directly, the game's folder acting as drive C:. An `.m3u` starts the game by itself when its program
+  is certain, otherwise on the desktop; the folder is hidden from EmulationStation and what the game writes there (saves,
+  high scores) is kept.
 - **BIOS**: the `bios` folder is checked against Recalbox's own list, and missing BIOS found in the collection are
   copied.
 - **Disk state…**: read without writing anything, it shows Romstalgia's files, orphans from old syncs, copies made by hand

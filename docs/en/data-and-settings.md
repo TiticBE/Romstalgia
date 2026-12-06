@@ -53,4 +53,4 @@ connection nothing is shown.
   into an [issue](https://github.com/TiticBE/Romstalgia/issues);
 - **Open the diagnostic logs folder**: one log per day (operations, errors, interface freezes), kept 30 days.
 
-The **File log** (toolbar) lists the latest copies, moves and deletions.
+The **File log** (toolbar "⋯" menu) lists the latest copies, moves and deletions.

@@ -40,12 +40,13 @@ range ce qui doit l'être, récupère les infos et les médias des jeux, et copi
 ## Où trouver quoi
 
 - **Barre d'outils** : scanner, ajouter des ROMs, réparer, synchroniser un appareil, copier sur une carte SD,
-  ScreenScraper, journal des fichiers, et le menu **« ⋯ »** pour ce qui vaut pour toute l'application (base de données,
-  dossier partagé, diagnostic, langue, à propos).
+  ScreenScraper, et le menu **« ⋯ »** pour ce qui vaut pour toute l'application (journal des fichiers, base de données,
+  dossier partagé, diagnostic, langue, à propos). À droite, le bouton **empreinte** (identifier des fichiers) et la
+  recherche.
 - **Menu de la collection** (le bouton à côté de son nom, en haut à gauche) : changer de collection, état de toutes
   les collections, vue par machine, importer des DATs, scan complet, fixdat, réglages de la collection.
 - **Clic droit sur un dossier** de l'arborescence : scanner, réparer, exporter les manquants, ajouter des images,
-  ignorer une machine.
+  choisir sa machine, ignorer une machine.
 - **Clic droit sur un jeu** : favoris et listes, conversion CHD, ajout à un catalogue ; **double-clic** : sa fiche.
 
 Chaque bouton et chaque option a une infobulle : survolez-le pour savoir exactement ce qu'il fait.

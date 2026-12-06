@@ -38,11 +38,13 @@ needs filing, fetches game info and media, and copies your selections to your de
 
 ## Where things are
 
-- **Toolbar**: scan, add ROMs, repair, sync a device, copy to an SD card, ScreenScraper, file log, and the **"⋯"** menu
-  for application-wide things (database, shared data folder, diagnostics, language, about).
+- **Toolbar**: scan, add ROMs, repair, sync a device, copy to an SD card, ScreenScraper, and the **"⋯"** menu for
+  application-wide things (file log, database, shared data folder, diagnostics, language, about). On the right, the
+  **fingerprint** button (identify files) and the search box.
 - **Collection menu** (the button next to its name, top left): switch collection, status of all collections, view by
   machine, import DATs, full scan, fixdat, collection settings.
-- **Right-click a folder** in the tree: scan, repair, export missing titles, add images, ignore a machine.
+- **Right-click a folder** in the tree: scan, repair, export missing titles, add images, choose its machine, ignore a
+  machine.
 - **Right-click a game**: favorites and lists, CHD conversion, add to a catalog; **double-click**: its details.
 
 Every button and option has a tooltip: hover over it to see exactly what it does.

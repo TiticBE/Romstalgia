@@ -24,6 +24,8 @@ ce qui manque, et met votre collection en ordre.
   le DAT l'attend, toujours après un aperçu, et rien n'est effacé sans passer par la corbeille.
 - **Savoir ce qui manque** : voyez où en est chaque collection et chaque machine, et exportez les titres manquants en
   fixdat.
+- **Identifier un fichier** : le bouton empreinte dit à quel jeu correspond un fichier, dans toutes
+  vos collections, sans rien copier.
 
 Aussi au programme : infos et jaquettes depuis ScreenScraper, listes, et copie de vos jeux vers une
 console ou un frontend. Tout est expliqué dans le [guide de l'utilisateur](docs/fr/index.md).

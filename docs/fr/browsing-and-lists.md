@@ -34,11 +34,22 @@ Le champ de recherche en haut à droite cherche dans toute la collection : par n
 par somme (CRC32, MD5 ou SHA1 collé). La recherche se filtre par machine, type de version, possession, note, genre.
 **En faire une liste intelligente…** garde la recherche comme liste.
 
+Une disquette Atari 8 bits (ATR) ou Atari ST (ST, MSA, STX) se trouve aussi par les fichiers qu'elle contient :
+« Boulder Dash » trouve la disquette qui contient `BOULDERD.ASH`, et l'infobulle de la ligne le dit. Le contenu est lu
+après le scan, en tâche de fond.
+
+## Identifier des fichiers
+
+Le bouton **empreinte**, à côté de la recherche (**Identifier des fichiers…**), reconnaît des fichiers par leurs sommes
+dans toutes les collections, sans les copier, les déplacer ni rien enregistrer. Pour chaque fichier (ou chaque fichier
+d'un zip ou d'un 7z) : taille, CRC32, MD5, SHA1, puis les jeux reconnus avec leur collection et leur état. Tant que le
+volet est ouvert, des fichiers déposés sur la fenêtre y sont identifiés au lieu d'être ajoutés.
+
 ## Fiche d'un jeu
 
 Double-clic sur un jeu : sa fiche. Elle montre les fichiers et leur état, les infos et les médias, les autres versions
 et collections où il est, vos notes, ses étiquettes, ses statistiques de jeu sur vos appareils, ses sauvegardes, et
-l'émulateur choisi pour lui.
+l'émulateur choisi pour lui. Pour une disquette ATR, ST, MSA ou STX, elle montre aussi les fichiers qu'elle contient.
 
 ## Notes et étiquettes
 

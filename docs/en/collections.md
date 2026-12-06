@@ -65,6 +65,13 @@ Its games get everything the others have: details, ScreenScraper, ratings, lists
 An **unknown file** from another collection can join a catalog too: right-click its row › **Add to a personal
 catalog…**, or from the list of the "unknown files" badge.
 
+## Machine of a DAT
+
+A DAT's machine is recognized from its name. When the name doesn't tell (an "Other" DAT without "Atari ST" in its name,
+a No-Intro DAT with an unknown name, marked "unknown machine" in the tree): right-click the DAT or a folder ›
+**Machine…**, then a machine from the list, or **Automatic** to go back to detection. The choice applies everywhere
+(view by machine, folder on the device, ratings, scraping) and survives a re-import.
+
 ## Ignored machines and branches
 
 Right-click a folder in the tree › **Ignore this machine** (or **Ignore this branch**): its DATs stay visible but leave

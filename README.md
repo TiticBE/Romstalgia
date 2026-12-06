@@ -23,6 +23,8 @@ puts your collection in order.
   after a preview, and nothing is deleted without going through the recycle bin.
 - **Know what is missing**: see how complete each collection and each machine is, and export the missing titles as a
   fixdat.
+- **Identify a file**: the fingerprint button tells you which game a file is, across all your
+  collections, without copying anything.
 
 Also included: game info and covers from ScreenScraper, lists, and copying your games to a
 console or a frontend. Everything is explained in the [user guide](docs/en/index.md).

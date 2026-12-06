@@ -55,4 +55,4 @@ Menu « ⋯ » › **Diagnostic** :
   à coller dans un [ticket](https://github.com/TiticBE/Romstalgia/issues) ;
 - **Ouvrir le dossier des journaux de diagnostic** : un journal par jour (opérations, erreurs, gels de l'interface), gardé 30 jours.
 
-Le **Journal des fichiers** (barre d'outils) liste les dernières copies, déplacements et suppressions.
+Le **Journal des fichiers** (menu « ⋯ » de la barre d'outils) liste les dernières copies, déplacements et suppressions.

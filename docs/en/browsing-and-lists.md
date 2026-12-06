@@ -34,10 +34,21 @@ The search box at the top right searches the whole collection: by name (or by a 
 checksum (pasted CRC32, MD5 or SHA1). It can be filtered by machine, version type, ownership, rating and genre. **Make it
 a smart list…** keeps the search as a list.
 
+An Atari 8-bit (ATR) or Atari ST (ST, MSA, STX) disk is also found by the files it contains: "Boulder Dash" finds the disk
+holding `BOULDERD.ASH`, and the row's tooltip says so. Contents are read after the scan, in the background.
+
+## Identify files
+
+The **fingerprint** button next to the search box (**Identify files…**) recognizes files by their checksums in all
+collections, without copying, moving or recording anything. For each file (or each file in a zip or 7z): size, CRC32,
+MD5, SHA1, then the games recognized with their collection and state. While the pane is open, files dropped on the window
+are identified there instead of being added.
+
 ## Game details
 
 Double-click a game to open its details: its files and their state, info and media, the other versions and collections
-it appears in, your notes, its tags, its play statistics on your devices, its saves, and the emulator chosen for it.
+it appears in, your notes, its tags, its play statistics on your devices, its saves, and the emulator chosen for it. For
+an ATR, ST, MSA or STX disk it also shows the files on the disk.
 
 ## Ratings and tags
 

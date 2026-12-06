@@ -69,6 +69,13 @@ réutiliser ailleurs. Ses jeux ont tout ce qu'ont les autres : fiche, ScreenScra
 Un **fichier inconnu** d'une autre collection peut aussi rejoindre un catalogue : clic droit sur sa ligne ›
 **Ajouter à un catalogue personnel…**, ou depuis la liste de la pastille « fichiers inconnus ».
 
+## Machine d'un DAT
+
+La machine d'un DAT est reconnue à son nom. Quand le nom ne la dit pas (un DAT « Autre » sans « Atari ST » dans son nom,
+un DAT No-Intro au nom inconnu, marqué « machine inconnue » dans l'arborescence) : clic droit sur le DAT ou sur un
+dossier › **Machine…**, puis une machine de la liste, ou **Automatique** pour revenir à la détection. Le choix vaut
+partout (vue par machine, dossier sur l'appareil, notes, scraping) et reste après une réimportation.
+
 ## Machines et branches ignorées
 
 Clic droit sur un dossier de l'arborescence › **Ignorer cette machine** (ou **Ignorer cette branche**) : ses DATs
