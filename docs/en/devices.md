@@ -6,8 +6,10 @@ Romstalgia copies your games to your devices and keeps track of what it put ther
 profiles window: one profile per device, with its folder or network share, the lists to send and its options. The window
 only shows the options that kind of device supports.
 
-Devices are **shared by all collections**: one profile takes lists from any collection ("TOSEC › Favorites", "MAME ›
-Arcade"), whichever collection is open. A game present in two collections is copied only once.
+Devices are **shared by all collections**, and lists are ticked **by name**: ticking "Recalbox" sends the "Recalbox" list
+of every collection (TOSEC, Peter Putnik…), even one created later; ticking "Favorites" sends the favorites of all
+collections. The tooltip of a name tells which collections have a list with that name. A renamed list is still sent
+under its new name. A game present in two collections is copied only once.
 
 The **folder of each machine** on the device is suggested from the machine or DAT name ("Atari ST - Peter Putnik - HD
 Adaptations" goes to `atarist`). Type it in its field or pick it with the button next to it, from the known folders
@@ -44,8 +46,10 @@ Folder: the SD card, a disk, or the `\\RECALBOX\share` network share.
   hatariB launches directly, the game's folder acting as drive C:. An `.m3u` starts the game by itself when its program
   is certain, otherwise on the desktop; the folder is hidden from EmulationStation and what the game writes there (saves,
   high scores) is kept.
-- **BIOS**: the `bios` folder is checked against Recalbox's own list, and missing BIOS found in the collection are
-  copied.
+- **BIOS**: the `bios` folder is checked against Recalbox's own list, and missing BIOS found in any collection, the
+  device's own first, are copied. When several files fit (the Atari ST TOS comes in several versions and countries),
+  Romstalgia skips bad dumps and takes the country of the Windows keyboard (a French AZERTY keyboard gets the French
+  TOS), otherwise English. A BIOS already there is never replaced.
 - **Disk state…**: read without writing anything, it shows Romstalgia's files, orphans from old syncs, copies made by hand
   (to adopt into a list), unknown, missing or damaged files, and the space per machine. Clean-up is chosen file by file.
   Recalbox's own files (`gamelist.xml`, saves, BIOS…) are never touched.
@@ -61,12 +65,38 @@ Batocera's developer options.
 ## MiSTer
 
 Copies into `games\<core>` on the SD card, a USB drive or a share (NES, SNES, MegaDrive, PSX, Amiga…), without game
-lists. Missing BIOS are placed in the core's folder under the name it expects (`boot0.rom`…).
+lists. Missing BIOS are placed in the core's folder under the name it expects (`boot0.rom`…), including the Atari ST
+TOS (`games\AtariST\TOS.IMG`, loaded when the core starts), the Amiga Kickstarts (`KICK.ROM`, `a500.rom`,
+`a1200.rom`, `CD32.rom`…), the Atari 800 OS and BASIC, the Mega CD, Saturn and Atari 7800 BIOS (the one for the keyboard's
+region: Europe for a European keyboard) and the Neo Geo files (`000-lo.lo`, `sfix.sfix`, `neo-epo.sp1`, `sp-s2.sp1`,
+`uni-bios.rom`), also taken from a MAME `neogeo` set.
+
+**MAME arcade** games go to `games\mame`, with their parent game and BIOS. The MiSTer does not start them directly: each
+arcade game in its menu is a `.mra` file in the `_Arcade` folder (installed by `update_all`), which tells which core to
+load and which ROMs to take from these zips. So you need that `.mra`, and a MAME set whose ROMs are the ones it expects.
+
+For the Atari ST, Romstalgia reports formats the MiSTer can't read: it reads `.st`, `.stx`, `.scp` and `.ipf`, but not
+`.msa`. `.stx`, `.scp` and `.ipf` files need a MiSTer from December 3, 2026 or later and an Atari ST core from
+November 11, 2026 or later (an "unstable" build for now); `.ipf` files also need `libcapsimg.so` in `linux` on the card;
+the MiSTer can't read them inside a zip, so Romstalgia copies them unzipped.
+
+**Atari ST hard-disk games** (Peter Putnik's adaptations…) all go into one hard-disk image,
+`games\AtariST\Romstalgia.vhd`: one folder per game in `C:\GAMES`, with a free driver to boot. Romstalgia rebuilds it when
+the games in the list change, keeping what the games wrote there (saves, high scores); those of a removed game go to the
+card's trash. To play:
+
+1. in the Atari ST core, open the menu (F12), then **System**, and mount `Romstalgia.vhd` in **HDD0**;
+2. restart the core (**Reset**): the TOS boots from the image and shows its desktop with drive C:;
+3. open `C:\GAMES`, the game's folder, and run its program (usually `RUNME.TOS`).
+
+The MiSTer keeps the image mounted from one session to the next. Sync while the core is not running: an image replaced
+during a game would lose what the game writes afterwards. The image is 512 MB at most; games that don't fit are
+reported.
 
 ## LaunchBox
 
 A LaunchBox profile (Windows) copies games into their platform's games folder and registers them in
-`Data\Platforms\<platform>.xml`; each list becomes a playlist, favorites the "Favorite" box, and media go into the image,
+`Data\Platforms\<platform>.xml`; each list name becomes a playlist (one for all collections), favorites the "Favorite" box, and media go into the image,
 video and manual folders. A game already in LaunchBox is reused as is. Romstalgia refuses to write while LaunchBox or Big
 Box is running, and backs up each XML file before rewriting it (`Backups\Romstalgia`).
 
