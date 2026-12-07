@@ -7,12 +7,12 @@ profiles window: one profile per device, with its folder or network share, the l
 only shows the options that kind of device supports.
 
 Devices are **shared by all collections**, and lists are ticked **by name**: ticking "Recalbox" sends the "Recalbox" list
-of every collection (TOSEC, Peter Putnik…), even one created later; ticking "Favorites" sends the favorites of all
+of every collection (TOSEC, No-Intro…), even one created later; ticking "Favorites" sends the favorites of all
 collections. The tooltip of a name tells which collections have a list with that name. A renamed list is still sent
 under its new name. A game present in two collections is copied only once.
 
-The **folder of each machine** on the device is suggested from the machine or DAT name ("Atari ST - Peter Putnik - HD
-Adaptations" goes to `atarist`). Type it in its field or pick it with the button next to it, from the known folders
+The **folder of each machine** on the device is suggested from the machine or DAT name ("Atari ST - [STX]" goes to
+`atarist`). Type it in its field or pick it with the button next to it, from the known folders
 ("Atari ST — atarist") and those already on the device. Empty: the machine is not copied.
 
 ![Syncing a Recalbox](../../images/sync.en.png)
@@ -42,7 +42,7 @@ Folder: the SD card, a disk, or the `\\RECALBOX\share` network share.
   by hand is kept, and reported.
 - Core **options** (machine model: Atari ST, Amiga, Thomson, Atari 8-bit…), per machine or per game, in `.core.cfg`
   files.
-- **Atari ST hard-disk games** (Peter Putnik's adaptations…): recognized from their files, they are sent in a form
+- **Atari ST games adapted for hard disk**: recognized from their files, they are sent in a form
   hatariB launches directly, the game's folder acting as drive C:. An `.m3u` starts the game by itself when its program
   is certain, otherwise on the desktop; the folder is hidden from EmulationStation and what the game writes there (saves,
   high scores) is kept.
@@ -80,7 +80,7 @@ For the Atari ST, Romstalgia reports formats the MiSTer can't read: it reads `.s
 November 11, 2026 or later (an "unstable" build for now); `.ipf` files also need `libcapsimg.so` in `linux` on the card;
 the MiSTer can't read them inside a zip, so Romstalgia copies them unzipped.
 
-**Atari ST hard-disk games** (Peter Putnik's adaptations…) all go into one hard-disk image,
+**Atari ST games adapted for hard disk** all go into one hard-disk image,
 `games\AtariST\Romstalgia.vhd`: one folder per game in `C:\GAMES`, with a free driver to boot. Romstalgia rebuilds it when
 the games in the list change, keeping what the games wrote there (saves, high scores); those of a removed game go to the
 card's trash. To play:

@@ -7,13 +7,13 @@ Romstalgia copie vos jeux sur vos appareils et garde la trace de ce qu'il y a mi
 listes à y envoyer et ses options. La fenêtre n'affiche que les options que ce type d'appareil sait faire.
 
 Les appareils sont **communs à toutes les collections**, et les listes s'y cochent **par leur nom** : cocher
-« Recalbox » envoie la liste « Recalbox » de chaque collection (TOSEC, Peter Putnik…), même celle créée plus tard ;
+« Recalbox » envoie la liste « Recalbox » de chaque collection (TOSEC, No-Intro…), même celle créée plus tard ;
 cocher « Favoris » envoie les favoris de toutes les collections. L'infobulle d'un nom dit quelles collections ont une
 liste de ce nom. Une liste renommée reste envoyée sous son nouveau nom. Un jeu présent dans deux collections n'est copié
 qu'une fois.
 
 Le **dossier de chaque machine** sur l'appareil est proposé d'après le nom de la machine ou du DAT (« Atari ST -
-Peter Putnik - HD Adaptations » va dans `atarist`). Il se tape dans son champ ou se choisit avec le bouton à côté,
+[STX] » va dans `atarist`). Il se tape dans son champ ou se choisit avec le bouton à côté,
 dans la liste des dossiers connus (« Atari ST — atarist ») et de ceux déjà présents sur l'appareil. Vide : la machine
 n'est pas copiée.
 
@@ -47,7 +47,7 @@ Dossier : la carte SD, un disque, ou le partage réseau `\\RECALBOX\share`.
   une clé écrite à la main y est gardée, et signalée.
 - **Options** du cœur (modèle de la machine : Atari ST, Amiga, Thomson, Atari 8 bits…), par machine ou par jeu, dans les
   fichiers `.core.cfg`.
-- **Jeux Atari ST pour disque dur** (adaptations de Peter Putnik…) : reconnus d'après leurs fichiers, ils sont envoyés
+- **Jeux Atari ST adaptés pour disque dur** : reconnus d'après leurs fichiers, ils sont envoyés
   sous une forme que hatariB lance directement, le dossier du jeu servant de lecteur C:. Un `.m3u` démarre le jeu tout
   seul quand son programme est sûr, sinon sur le bureau ; le dossier est masqué pour EmulationStation et ce que le jeu y
   écrit (sauvegardes, scores) est gardé.
@@ -87,7 +87,7 @@ pas `.msa`. Les `.stx`, `.scp` et `.ipf` demandent un MiSTer du 3 décembre 2026
 11 novembre 2026 ou plus récent (pour l'instant en version « unstable ») ; les `.ipf` demandent aussi le fichier
 `libcapsimg.so` dans `linux` sur la carte ; le MiSTer ne les lit pas dans un zip, Romstalgia les copie donc décompressés.
 
-Les **jeux Atari ST pour disque dur** (adaptations de Peter Putnik…) vont tous dans une image de disque dur,
+Les **jeux Atari ST adaptés pour disque dur** vont tous dans une image de disque dur,
 `games\AtariST\Romstalgia.vhd` : un dossier par jeu dans `C:\GAMES`, avec un pilote libre pour démarrer. Romstalgia la refait
 quand les jeux de la liste changent, en gardant ce que les jeux y ont écrit (sauvegardes, scores) ; celles d'un jeu
 retiré vont dans la corbeille de la carte. Pour jouer :
