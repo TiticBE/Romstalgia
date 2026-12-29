@@ -35,16 +35,23 @@ Pick one and give it a name; that's all. Other actions stay greyed out until a c
 
 From the welcome screen, or later from the collection menu › **Import DATs**:
 
-- **A file (zip, dat)…**: the pack as you downloaded it (zip), or a single DAT;
+- **Files (zip, dat)…**: the pack as you downloaded it (zip), or one or more DATs;
 - **A folder of DATs…**: an unpacked pack, subfolders included.
+
+You can also **drop them on the window**: they go to the collection that already has them, otherwise to the displayed one
+(or the one of their format).
+
+A DAT that is already imported, or older than yours, is ignored. In a collection that has already been scanned, if a
+folder named after a new DAT exists under the root folder, even in a subfolder, Romstalgia reads it and offers to put it in
+its place.
 
 Romstalgia recognises the **naming format** (TOSEC, No-Intro or Other) and says so when the import ends. Re-importing a
 newer pack only reads the DATs that changed; added, removed and renamed games are logged, and your lists and ratings
-follow renamed games. An import never touches the collection's files.
+follow renamed games. An import never touches the collection's files without your consent.
 
-Where to find DATs: the [TOSEC](https://www.tosecdev.org/), [No-Intro (Dat-o-Matic)](https://datomatic.no-intro.org/),
-[Redump](http://redump.org/), [MAME](https://www.mamedev.org/) and
-[FinalBurn Neo](https://github.com/finalburnneo/FBNeo) websites.
+Where to find DATs: the links on the welcome screen, or the [TOSEC](https://www.tosecdev.org/), [No-Intro (Dat-o-Matic)](https://datomatic.no-intro.org/),
+[Redump](https://redump.info/), [MAME](https://www.mamedev.org/) and
+[FinalBurn Neo](https://github.com/libretro/FBNeo/tree/master/dats) websites.
 
 ## Choose the root folder
 

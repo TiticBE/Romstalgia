@@ -29,8 +29,8 @@ counts, ready to copy.
 
 ## Adding ROMs
 
-**Add ROMs…** (toolbar, or drag and drop a folder onto the window): pick any folder. Each file is looked up in every
-DAT of the collection.
+**Add ROMs…** (toolbar): pick any folder. Or drop files and folders onto the window: only they are analyzed, not the rest
+of their folder; a `.cue` or `.gdi` comes with its tracks. Each file is looked up in every DAT of the collection.
 
 1. **Preview**: titles completed or partial, files already there, unknown files, space needed. Nothing is written yet.
 2. **Copy** or **move**: each ROM goes into its game's official zip (or unzipped, depending on the collection). Every

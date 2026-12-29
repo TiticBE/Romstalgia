@@ -30,8 +30,9 @@ pastille donne la liste de ce qu'elle compte, à copier.
 
 ## Ajouter des ROMs
 
-**Ajouter des ROMs…** (barre d'outils, ou glisser-déposer un dossier sur la fenêtre) : choisissez n'importe quel dossier.
-Chaque fichier y est cherché dans tous les DATs de la collection.
+**Ajouter des ROMs…** (barre d'outils) : choisissez n'importe quel dossier. Ou déposez des fichiers et des dossiers sur la
+fenêtre : eux seuls sont analysés, pas le reste de leur dossier ; un `.cue` ou un `.gdi` vient avec ses pistes. Chaque
+fichier est cherché dans tous les DATs de la collection.
 
 1. **Aperçu** : titres complétés ou partiels, fichiers déjà présents, inconnus, place nécessaire. Rien n'est encore
    écrit.

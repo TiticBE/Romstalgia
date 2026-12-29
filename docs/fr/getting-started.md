@@ -35,16 +35,22 @@ Choisissez, donnez-lui un nom, c'est tout. Les autres actions restent grisées t
 
 Dans l'écran d'accueil, ou plus tard dans le menu de la collection › **Importer des DATs** :
 
-- **Un fichier (zip, dat)…** : le pack tel que vous l'avez téléchargé (zip), ou un seul DAT ;
+- **Des fichiers (zip, dat)…** : le pack tel que vous l'avez téléchargé (zip), ou un ou plusieurs DATs ;
 - **Un dossier de DATs…** : un pack déjà décompressé, sous-dossiers compris.
+
+Vous pouvez aussi les **déposer sur la fenêtre** : ils vont dans la collection qui les a déjà, sinon dans celle affichée
+(ou dans celle de leur format).
+
+Un DAT déjà importé, ou plus ancien que le vôtre, est ignoré. Dans une collection déjà scannée, si un dossier au nom d'un
+nouveau DAT existe sous le dossier racine, même dans un sous-dossier, Romstalgia le lit et propose de le mettre à sa place.
 
 Romstalgia reconnaît le **format des noms** (TOSEC, No-Intro ou Autre) et le dit à la fin de l'import. Réimporter un
 pack plus récent ne relit que les DATs qui ont changé ; les jeux ajoutés, retirés et renommés sont notés dans le
-journal, et vos listes et notes suivent les jeux renommés. Aucun fichier de la collection n'est touché par un import.
+journal, et vos listes et notes suivent les jeux renommés. Aucun fichier de la collection n'est touché par un import sans votre accord.
 
-Où trouver les DATs : sur les sites de [TOSEC](https://www.tosecdev.org/),
-[No-Intro (Dat-o-Matic)](https://datomatic.no-intro.org/), [Redump](http://redump.org/),
-[MAME](https://www.mamedev.org/) et [FinalBurn Neo](https://github.com/finalburnneo/FBNeo).
+Où trouver les DATs : par les liens de l'écran d'accueil, ou sur les sites de [TOSEC](https://www.tosecdev.org/),
+[No-Intro (Dat-o-Matic)](https://datomatic.no-intro.org/), [Redump](https://redump.info/),
+[MAME](https://www.mamedev.org/) et [FinalBurn Neo](https://github.com/libretro/FBNeo/tree/master/dats).
 
 ## Choisir le dossier racine
 

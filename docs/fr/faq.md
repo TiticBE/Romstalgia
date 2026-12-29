@@ -12,7 +12,7 @@ Non. Il ne contient, ne télécharge et ne signale aucun site de jeux. Il gère 
 
 **Où trouver les DATs ?**
 Sur les sites de [TOSEC](https://www.tosecdev.org/), [No-Intro](https://datomatic.no-intro.org/),
-[Redump](http://redump.org/), [MAME](https://www.mamedev.org/) et [FinalBurn Neo](https://github.com/finalburnneo/FBNeo).
+[Redump](https://redump.info/), [MAME](https://www.mamedev.org/) et [FinalBurn Neo](https://github.com/libretro/FBNeo/tree/master/dats).
 
 **Romstalgia peut-il abîmer mes fichiers ?**
 Il est fait pour l'éviter : rien n'est écrit sans aperçu, chaque zip est vérifié avant de remplacer l'ancien, toute
@@ -48,7 +48,8 @@ Oui, pas en même temps : voir le dossier de données partagé dans [Données et
 
 **Comment signaler un problème ?**
 Menu « ⋯ » › **Diagnostic** › **Copier le diagnostic**, puis ouvrez un
-[ticket](https://github.com/TiticBE/Romstalgia/issues) en le collant, avec ce que vous faisiez.
+[ticket](https://github.com/TiticBE/Romstalgia/issues) en le collant, avec ce que vous faisiez. Après un plantage, Romstalgia le
+propose au démarrage suivant : **Signaler le problème** copie le diagnostic et ouvre le ticket.
 
 **Où poser une question ou proposer une idée ?**
 Dans les [Discussions](https://github.com/TiticBE/Romstalgia/discussions), en français ou en anglais.
